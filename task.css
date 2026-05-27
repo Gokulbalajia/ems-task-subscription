@@ -1,0 +1,28 @@
+#part1{
+    background-color: deeppink;
+    text-align: center;
+    padding: 1px;
+    
+}
+#part2,#part3,#part4{
+    background-color: rgb(1, 5, 6);
+    color: white;
+    display: inline-block;
+    padding: 20px;
+    vertical-align: top;
+    margin: 10px;
+    border-radius: 20px;
+    text-align: center;
+}
+#part2-box,#part3-box,#part4-box{
+   border: 1px solid white;
+   padding: 10px;
+    border-radius: 10px;
+}
+#all{
+    text-align: center;
+    padding: 10px;
+}
+#main{
+    padding: 50px;
+}
